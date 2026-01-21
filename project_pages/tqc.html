@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="stylesheet" href="../css/project.css"/>
+  <link rel="stylesheet" href="../css/topbar.css"/>
+  <link rel="stylesheet" href="../css/font_family.css"/>
+  <link rel="stylesheet" href="../css/default.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+  <link rel="stylesheet" href="../css/gallery.css">
+  <title>TQC – Test Quality Control</title>
+  <style>
+    /* UI Customizations */
+    .project-details { max-width: 1100px; } /* Wider container for better grid display */
+    
+    .category-title {
+      font-family: "Orbitron", sans-serif;
+      color: #924141;
+      border-left: 5px solid #924141;
+      padding-left: 15px;
+      margin: 40px 0 20px;
+      font-size: 1.3rem;
+      text-transform: uppercase;
+    }
+
+    /* Smaller, uniform screenshots */
+    .screenshot-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      justify-content: flex-start;
+      margin-bottom: 30px;
+    }
+    .screenshot-grid img {
+      width: 160px; /* Reduced size */
+      border-radius: 10px;
+      border: 1px solid #ddd;
+      transition: transform 0.3s;
+    }
+    .screenshot-grid img:hover { transform: scale(1.1); z-index: 10; }
+
+    /* Theme Switcher */
+    .theme-toggle-bar {
+      display: flex;
+      background: #f0f0f0;
+      padding: 5px;
+      border-radius: 30px;
+      width: fit-content;
+      margin: 0 auto 30px;
+    }
+    .theme-btn {
+      padding: 8px 25px;
+      border: none;
+      background: transparent;
+      cursor: pointer;
+      border-radius: 25px;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+    .theme-btn.active { background: #924141; color: white; }
+
+    /* Logic for showing/hiding themes */
+    .dark-img { display: none; }
+    body.dark-theme .light-img { display: none; }
+    body.dark-theme .dark-img { display: block; }
+
+    .web-grid img { width: 450px; } /* Web screens can be slightly larger */
+  </style>
+</head>
+<body>
+  <div id="header"></div>
+  <main>
+    <section class="project-details">
+      <!-- Standardized Splash/Logo -->
+      <img src="../img/projects/tqc/android_splash.png" alt="TQC Logo" style="max-height: 120px; width: auto; display: block; margin: 0 auto 20px;">
+      
+      <h1>TQC: Integrated Quality Control</h1>
+      <div class="line"></div>
+
+      <div class="content-container">
+        <table class="details-table">
+          <tr><th>Category:</th><td>Mobile (Flutter) & Web Integration</td></tr>
+          <tr><th>Backend:</th><td>FastAPI (Python)</td></tr>
+          <tr><th>Specialization:</th><td>AI Entegration & OCR Systems</td></tr>
+        </table>
+        <p>
+          TQC is a cross-platform testing suite designed for high-precision quality control. My primary focus was the <strong>seamless integration</strong> of AI capabilities into the user workflow.
+        </p>
+        <ul>
+          <li><strong>AI & OCR Entegration:</strong> I integrated advanced Image Processing and OCR models into the Flutter frontend and FastAPI backend, enabling automated data extraction from test images.</li>
+          <li><strong>Theme Engine:</strong> Developed a robust light/dark mode system that maintains consistency across complex UI components like results and template builders.</li>
+          <li><strong>Backend Orchestration:</strong> Built the FastAPI communication layer to handle heavy image processing tasks and result generation.</li>
+        </ul>
+      </div>
+
+      <div class="line"></div>
+
+      <!-- Theme Switcher for Mobile -->
+      <div class="theme-toggle-bar">
+        <button class="theme-btn active" id="lightBtn" onclick="toggleTheme('light')"><i class="fa-solid fa-sun"></i> Light Mode</button>
+        <button class="theme-btn" id="darkBtn" onclick="toggleTheme('dark')"><i class="fa-solid fa-moon"></i> Dark Mode</button>
+      </div>
+
+      <!-- MOBILE SECTION -->
+      <h2 class="section-title"><i class="fa-solid fa-mobile-screen"></i> Android Application</h2>
+
+      <!-- Group 1: Core & Configuration -->
+      <h3 class="category-title">Core & Configuration</h3>
+      <div class="screenshot-grid">
+        <img src="../img/projects/tqc/android_home_light.png" class="light-img" alt="Home">
+        <img src="../img/projects/tqc/android_home_dark.png" class="dark-img" alt="Home">
+        
+        <img src="../img/projects/tqc/android_settings_light.png" class="light-img" alt="Settings">
+        <img src="../img/projects/tqc/android_settings_dark.png" class="dark-img" alt="Settings">
+
+        <img src="../img/projects/tqc/android_base_url_light.png" class="light-img" alt="Base URL">
+        <img src="../img/projects/tqc/android_base_url_dark.png" class="dark-img" alt="Base URL">
+
+        <img src="../img/projects/tqc/android_licences_light.png" class="light-img" alt="Licences">
+        <img src="../img/projects/tqc/android_licences_dark.png" class="dark-img" alt="Licences">
+      </div>
+
+      <!-- Group 2: Templates -->
+      <h3 class="category-title">Templates Management</h3>
+      <div class="screenshot-grid">
+        <img src="../img/projects/tqc/android_template_list_light.png" class="light-img" alt="Template List">
+        <img src="../img/projects/tqc/android_template_list_dark.png" class="dark-img" alt="Template List">
+
+        <img src="../img/projects/tqc/android_templates_light.png" class="light-img" alt="Template Detail">
+        <img src="../img/projects/tqc/android_templates_dark.png" class="dark-img" alt="Template Detail">
+      </div>
+
+      <!-- Group 3: Testing & AI Results -->
+      <h3 class="category-title">Testing & OCR Results</h3>
+      <div class="screenshot-grid">
+        <img src="../img/projects/tqc/android_test_1_light.png" class="light-img" alt="Test Step 1">
+        <img src="../img/projects/tqc/android_test_1_dark.png" class="dark-img" alt="Test Step 1">
+
+        <img src="../img/projects/tqc/android_test_2_light.png" class="light-img" alt="Test Step 2">
+        <img src="../img/projects/tqc/android_test_2_dark.png" class="dark-img" alt="Test Step 2">
+
+        <img src="../img/projects/tqc/android_test_3_light.png" class="light-img" alt="Test Step 3">
+        <img src="../img/projects/tqc/android_test_3_dark.png" class="dark-img" alt="Test Step 3">
+
+        <img src="../img/projects/tqc/android_test_4_light.png" class="light-img" alt="Test Step 4">
+        <img src="../img/projects/tqc/android_test_4_dark.png" class="dark-img" alt="Test Step 4">
+
+        <img src="../img/projects/tqc/android_result_light.png" class="light-img" alt="AI Result">
+        <img src="../img/projects/tqc/android_result_dark.png" class="dark-img" alt="AI Result">
+      </div>
+
+      <!-- WEB SECTION -->
+      <h2 class="section-title"><i class="fa-solid fa-display"></i> Web Dashboard</h2>
+      <div class="screenshot-grid web-grid">
+        <img src="../img/projects/tqc/web2.png" alt="Web 2">
+        <img src="../img/projects/tqc/web3.png" alt="Web 3">
+        <img src="../img/projects/tqc/web4.png" alt="Web 4">
+        <img src="../img/projects/tqc/web5.png" alt="Web 5">
+      </div>
+
+      <div class="line"></div>
+      <a href="turbo_charger_shop_application.html" class="next-project">Next Project</a>
+      <a href="areaionx_web.html" class="previous-project">Previous Project</a>
+    </section>
+  </main>
+  <div id="footer"></div>
+
+  <script>
+    function toggleTheme(theme) {
+      const body = document.body;
+      const lightBtn = document.getElementById('lightBtn');
+      const darkBtn = document.getElementById('darkBtn');
+
+      if (theme === 'dark') {
+        body.classList.add('dark-theme');
+        darkBtn.classList.add('active');
+        lightBtn.classList.remove('active');
+      } else {
+        body.classList.remove('dark-theme');
+        lightBtn.classList.add('active');
+        darkBtn.classList.remove('active');
+      }
+    }
+  </script>
+  <script src="../js/header_footer.js"></script>
+  <script src="../js/search.js"></script>
+  <script src="../js/scroll.js"></script>
+  <script src="../js/gallery.js"></script>
+</body>
+</html>

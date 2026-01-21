@@ -257,3 +257,10 @@ footer {
   .project-preview img { max-width: 98%; padding: 8px; }
   .next-project, .previous-project { right: 8px; left: 8px; bottom: 8px; }
 }
+
+/* Fix for large splash/mobile previews in the projects list */
+#preview-image {
+    max-height: 500px; /* Limits height so vertical mobile screens don't take over the page */
+    width: auto;
+    object-fit: contain;
+}

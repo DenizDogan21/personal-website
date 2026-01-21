@@ -1,0 +1,66 @@
+/* Lightbox Modal Styles */
+.lightbox-modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    padding-top: 50px;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.9);
+    cursor: default;
+}
+
+/* Updated Lightbox Content for Aspect Ratio */
+.lightbox-content {
+    margin: auto;
+    display: block;
+    width: auto;             /* Keep original width ratio */
+    height: auto;            /* Keep original height ratio */
+    max-width: 90%;          /* Don't overflow screen width */
+    max-height: 85vh;        /* Don't overflow screen height */
+    object-fit: contain;     /* Ensure the whole image fits without stretching */
+    border-radius: 8px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    animation: zoom 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+@keyframes zoom {
+    from {transform: scale(0.5)} 
+    to {transform: scale(1)}
+}
+
+/* Close, Prev, Next Buttons */
+.close-lightbox, .prev-btn, .next-btn {
+    position: absolute;
+    color: #f1f1f1;
+    font-size: 40px;
+    font-weight: bold;
+    transition: 0.3s;
+    cursor: pointer;
+    user-select: none;
+    background: rgba(0,0,0,0.3);
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+.close-lightbox { top: 15px; right: 35px; }
+.prev-btn { top: 50%; left: 20px; transform: translateY(-50%); }
+.next-btn { top: 50%; right: 20px; transform: translateY(-50%); }
+
+.close-lightbox:hover, .prev-btn:hover, .next-btn:hover {
+    color: #924141;
+    background: #fff;
+}
+
+/* Caption Text */
+#lightbox-caption {
+    margin: auto;
+    display: block;
+    width: 80%;
+    text-align: center;
+    color: #ccc;
+    padding: 10px 0;
+    font-family: 'Poppins', sans-serif;
+}
