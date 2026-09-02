@@ -44,6 +44,21 @@
 .line {
     width: 160px;
     height: 3px;
-    background-color: #555252; 
-    margin-bottom: 20px; 
+    background-color: #555252;
+    margin-bottom: 20px;
+}
+
+/* Responsive Area */
+
+@media (max-width: 600px) {
+    .container {
+        height: auto;
+        min-height: 100vh;
+        padding: 20px;
+    }
+    .contact-info {
+        margin-top: 60px;
+        width: 100%;
+        max-width: 320px;
+    }
 }

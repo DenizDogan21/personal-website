@@ -28,7 +28,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
   const footerHtml = `
   <footer>
-    <p>&copy; 2025 Deniz Doğan. All rights reserved.</p>
+    <p>&copy; 2026 Deniz Doğan. All rights reserved.</p>
   </footer>
   `;
 

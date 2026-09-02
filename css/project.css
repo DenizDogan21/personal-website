@@ -218,6 +218,11 @@ body {
 }
 
 /* Footer always at bottom */
+/* header_footer.js injects <footer> inside #footer, so #footer (the actual
+   flex child of body) needs the auto margin, not the <footer> tag itself. */
+#footer {
+  margin-top: auto;
+}
 footer {
   width: 100%;
   text-align: center;
@@ -256,6 +261,28 @@ footer {
   .project-list { padding-right: 0; }
   .project-preview img { max-width: 98%; padding: 8px; }
   .next-project, .previous-project { right: 8px; left: 8px; bottom: 8px; }
+}
+
+@media (max-width: 600px) {
+  .details-table th {
+    width: auto;
+    text-align: left;
+    padding-right: 10px;
+    font-size: 0.9rem;
+  }
+  .details-table td {
+    font-size: 0.9rem;
+    word-break: break-word;
+  }
+  .project-details h1 {
+    font-size: 1.8rem;
+  }
+  .next-project, .previous-project {
+    position: static;
+    display: block;
+    text-align: center;
+    margin-top: 12px;
+  }
 }
 
 /* Fix for large splash/mobile previews in the projects list */

@@ -35,3 +35,23 @@
 .about-image img:hover {
     transform: scale(1.1);
 }
+
+/* Responsive Area */
+
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        height: auto;
+        min-height: 100vh;
+        padding: 30px 20px;
+    }
+    .about-content {
+        padding: 10px;
+        text-align: center;
+    }
+    .about-image {
+        padding: 10px;
+        max-width: 260px;
+        margin: 0 auto;
+    }
+}

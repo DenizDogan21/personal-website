@@ -11,20 +11,28 @@
   <link rel="stylesheet"
         href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
         crossorigin="anonymous" referrerpolicy="no-referrer" />
-  <title>areaionx – Sophtrun Image Analytics</title>
+  <title>Areaionx</title>
+  <style>
+    .subsection-title {
+      font-family: "Orbitron", sans-serif;
+      color: #924141;
+      margin: 40px 0 10px;
+      font-size: 1.3rem;
+    }
+  </style>
 </head>
 <body>
   <div id="header"></div>
   <main>
     <section class="project-details">
       <img src="../img/projects/areaionx/areaionx_logo.png" alt="areaionx logo" class="project-main-logo">
-      <h1>Image Processing & Analytics</h1>
+      <h1>Areaionx</h1>
       <div class="line"></div>
       <div class="content-container">
         <table class="details-table">
           <tr>
             <th>Category:</th>
-            <td>Full-Stack Development</td>
+            <td>Backend, Mobile &amp; Edge Integration</td>
           </tr>
           <tr>
             <th>Year:</th>
@@ -36,24 +44,56 @@
           </tr>
         </table>
         <p>
-          Developed at Sophtrun, this project visualizes image processing analyses as real-time graphs and notifications.<br>
+          Areaionx brings together live video from IP cameras, AI-assisted features, and role-based access control (RBAC) so different users see only what's relevant to them &mdash; across a web dashboard, a mobile app, and Raspberry Pi-based edge hardware.
+        </p>
+        <p>
           <strong>My Role:</strong>
         </p>
         <ul>
-          <li>Integrating the AI model built by the image processing team</li>
-          <li>Developing the backend with FastAPI</li>
-          <li>Creating a responsive web frontend with Flutter (Android & iOS support coming soon)</li>
+          <li>Integrating GPT and Ollama (a locally-hosted LLM) into the platform</li>
+          <li>Developing the backend with FastAPI, including live-video streaming from IP cameras</li>
+          <li>Implementing role-based access control (RBAC) across web and mobile</li>
+          <li>Creating a responsive web frontend with Flutter</li>
+          <li>Building the Android app, with push notifications via Firebase Cloud Messaging delivered through Cloudflare</li>
         </ul>
+        <p>The AI models used in the product were developed by a teammate &mdash; my focus was integrating them into the system and the surrounding architecture.</p>
       </div>
+
+      <h2 class="subsection-title">Edge</h2>
+      <p>A Flutter mobile app for home automation, built to run against Raspberry Pi-based edge hardware &mdash; giving users a way to configure and monitor edge devices directly from their phone.</p>
       <div class="project-screenshots">
-        <img src="../img/projects/areaionx/areaionx_1.png" alt="areaionx screenshot 1">
-        <img src="../img/projects/areaionx/areaionx_2.png" alt="areaionx screenshot 2">
-        <img src="../img/projects/areaionx/areaionx_3.png" alt="areaionx screenshot 3">
-        <img src="../img/projects/areaionx/areaionx_4.png" alt="areaionx screenshot 4">
+        <img src="../img/projects/areaionx/areaionx_edge_base.png" alt="Areaionx edge device base configuration screen">
+        <img src="../img/projects/areaionx/areaionx_edge_dashboard.png" alt="Areaionx edge device dashboard screen">
+        <img src="../img/projects/areaionx/areaionx_edge_settings.png" alt="Areaionx edge device settings screen">
+        <img src="../img/projects/areaionx/areaionx_edge_settings2.png" alt="Areaionx edge device settings screen, additional options">
         <div class="line"></div>
       </div>
+
+      <h2 class="subsection-title">Mobile</h2>
+      <p>The primary Flutter mobile app that connects to the Areaionx backend &mdash; both the backend and this app were built as part of my role, giving users live monitoring, reports, and notifications on the go.</p>
+      <div class="project-screenshots">
+        <img src="../img/projects/areaionx/areaionx_mobile_dashboard.png" alt="Areaionx mobile app dashboard screen">
+        <img src="../img/projects/areaionx/areaionx_mobile_login.png" alt="Areaionx mobile app login screen">
+        <img src="../img/projects/areaionx/areaionx_mobile_noti.png" alt="Areaionx mobile app notifications screen">
+        <img src="../img/projects/areaionx/areaionx_mobile_reports.png" alt="Areaionx mobile app reports screen">
+        <img src="../img/projects/areaionx/areaionx_mobile_sidebar.png" alt="Areaionx mobile app navigation sidebar">
+        <img src="../img/projects/areaionx/areaionx_mobile_violations.png" alt="Areaionx mobile app violations list screen">
+        <div class="line"></div>
+      </div>
+
+      <h2 class="subsection-title">Web</h2>
+      <p>The backend and the responsive web frontend, giving users a full dashboard view of live camera feeds, reports, and account settings from a browser.</p>
+      <div class="project-screenshots">
+        <img src="../img/projects/areaionx/areaionx_web_dashboard.png" alt="Areaionx web dashboard overview">
+        <img src="../img/projects/areaionx/areaionx_geveze.png" alt="Areaionx AI chat assistant ('Geveze') interface">
+        <img src="../img/projects/areaionx/areaionx_profile.png" alt="Areaionx user profile screen">
+        <img src="../img/projects/areaionx/areaionx_reports_dark.png" alt="Areaionx web dashboard reports view, dark theme">
+        <img src="../img/projects/areaionx/areaionx_reports_mobile_dark.png" alt="Areaionx responsive reports view on mobile, dark theme">
+        <div class="line"></div>
+      </div>
+
       <div class="line"></div>
-      <a href="tqc.html" class="next-project">Next Project</a>
+      <a href="chelebi.html" class="next-project">Next Project</a>
       <a href="../pages/projects.html" class="previous-project">Back to Projects</a>
     </section>
   </main>

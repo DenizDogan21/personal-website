@@ -73,6 +73,21 @@
 @media(max-width:1300px){
     .topbar .wrapper.active .center a {
         font-size: 25px;
-        
+
+    }
+}
+
+@media (max-width: 600px) {
+    .topbar {
+        height: auto;
+        min-height: 50px;
+    }
+    .topbar .center {
+        flex-wrap: wrap;
+        row-gap: 4px;
+        padding: 8px 0;
+    }
+    .topbar .wrapper.active .center a {
+        font-size: 14px;
     }
 }
